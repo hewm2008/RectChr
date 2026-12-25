@@ -1,131 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="_图层_1" data-name="图层_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 269 86">
-  <!-- Generator: Adobe Illustrator 29.0.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 186)  -->
-  <defs>
-    <style>
-      .st0 {
-        fill: #17a768;
-      }
-
-      .st1 {
-        stroke: #86cbe1;
-      }
-
-      .st1, .st2, .st3, .st4 {
-        stroke-linecap: round;
-      }
-
-      .st1, .st2, .st4 {
-        fill: none;
-      }
-
-      .st1, .st5, .st3, .st4, .st6, .st7 {
-        stroke-miterlimit: 3;
-      }
-
-      .st1, .st3 {
-        stroke-width: 3.8px;
-      }
-
-      .st8 {
-        fill: #64b9d0;
-      }
-
-      .st2 {
-        stroke: #0b91b7;
-        stroke-linejoin: round;
-        stroke-width: 2.3px;
-      }
-
-      .st5 {
-        fill: #f4fafa;
-        stroke: #0b8f87;
-      }
-
-      .st5, .st4 {
-        stroke-width: 3px;
-      }
-
-      .st9 {
-        fill: #f6d55c;
-      }
-
-      .st10 {
-        fill: #28b67a;
-      }
-
-      .st3 {
-        stroke: #aebbc5;
-      }
-
-      .st11, .st12, .st13 {
-        isolation: isolate;
-      }
-
-      .st14 {
-        fill: #ed8b48;
-      }
-
-      .st4 {
-        stroke: #f0b24a;
-      }
-
-      .st15 {
-        fill: #168aad;
-      }
-
-      .st12 {
-        fill: #243447;
-      }
-
-      .st12, .st13 {
-        font-family: Arial-BoldMT, Arial;
-        font-size: 43px;
-        font-weight: 700;
-        letter-spacing: 0em;
-      }
-
-      .st6 {
-        fill: #cdd7de;
-      }
-
-      .st6, .st7 {
-        stroke: #24485b;
-        stroke-width: 1.5px;
-      }
-
-      .st16 {
-        fill: #2dbd78;
-      }
-
-      .st13 {
-        fill: #0b9b91;
-      }
-
-      .st7 {
-        fill: #d9e1e7;
-      }
-    </style>
-  </defs>
-  <g>
-    <rect class="st5" x="6.5" y="6.5" width="73" height="73" rx="16" ry="16"/>
-    <path class="st1" d="M20.2,30.8c1.5,12.9,12.2,18.2,21.3,28.9"/>
-    <path class="st4" d="M49.8,30.8c1.5,9.9,11.4,12.9,14.4,28.9"/>
-    <rect class="st7" x="16.4" y="22.5" width="53.2" height="10.6" rx="2.3" ry="2.3"/>
-    <rect class="st10" x="17.9" y="24" width="8.4" height="7.6" rx=".8" ry=".8"/>
-    <rect class="st9" x="27" y="24" width="7.6" height="7.6" rx=".8" ry=".8"/>
-    <rect class="st14" x="35.4" y="24" width="6.1" height="7.6" rx=".8" ry=".8"/>
-    <rect class="st0" x="42.2" y="24" width="12.9" height="7.6" rx=".8" ry=".8"/>
-    <rect class="st16" x="55.9" y="24" width="12.2" height="7.6" rx=".8" ry=".8"/>
-    <path class="st3" d="M17.2,48.3h52.4"/>
-    <path class="st2" d="M17.2,48.3l6.1-3.8,5.3,3,6.1-6.8,6.1,5.3,6.1-3.8,5.3,4.6,6.1-8.4,5.3,5.3,6.1-2.3"/>
-    <rect class="st6" x="16.4" y="58.2" width="53.2" height="9.9" rx="2.3" ry="2.3"/>
-    <rect class="st15" x="18.7" y="60.5" width="11.4" height="5.3" rx=".8" ry=".8"/>
-    <rect class="st8" x="34.6" y="60.5" width="7.6" height="5.3" rx=".8" ry=".8"/>
-    <rect class="st15" x="46.8" y="60.5" width="20.5" height="5.3" rx=".8" ry=".8"/>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 269 86">
+  <title>RectChr</title>
+  <g id="emblem">
+    <rect x="6.5" y="6.5" width="73" height="73" rx="16" ry="16" fill="#f4fafa" stroke="#0b8f87" stroke-width="3"/>
+    <rect x="19.5" y="25" width="24.3" height="8" rx="2.2" fill="#c72470"/>
+    <rect x="19.5" y="39" width="45" height="8" rx="2.2" fill="#49418b"/>
+    <rect x="19.5" y="53" width="33.4" height="8" rx="2.2" fill="#0b9b91"/>
   </g>
-  <g class="st11">
-    <text class="st12" transform="translate(94 54)"><tspan x="0" y="0">Rect</tspan></text>
-    <text class="st13" transform="translate(183.2 54)"><tspan x="0" y="0">Chr</tspan></text>
+  <g id="wordmark" transform="translate(68.32 -22.06) scale(0.84)">
+    <g id="Rect" fill="#251651" fill-rule="evenodd">
+      <path d="M27,97.9v-41.9h16.5c10.6,0,16.5,5,16.5,13.5s-2.8,10.4-8.3,12.8l9.5,15.6h-12.1l-7.6-12.8h-3.8v12.8h-10.7ZM37.5,64.7v11.6h5.8c4,0,6.2-2.2,6.2-6s-2.3-5.7-6.2-5.7h-5.8Z"/>
+      <path d="M89.9,85.1h-20.4c.8,5.8,8.6,7.3,13,2.8l5.8,5.8c-3,3.4-7.4,5.2-13.3,5.2-9.5,0-15.6-6.6-15.6-15.8s6.3-15.6,15.5-15.6,16.1,6.6,15.1,17.6h0ZM69.6,79.6h11c-.8-6-9.8-6.2-11,0Z"/>
+      <path d="M117.1,72.6l-5.2,6.8c-4.7-5.5-12.1-3.2-12.1,3.8s7.3,9.5,12.1,3.7l5.3,6.8c-9.1,10.8-27.1,3.8-27.1-10.5s17.5-21.1,26.9-10.6h0Z"/>
+      <path d="M121.3,59.7h9.6v8.5h5.8v8.6h-5.8v9.5c0,3.2,1.8,4.2,5.5,2.8l1.7,8c-7,3.8-16.8,2-16.8-8.5v-11.8h-3.8v-8.6h3.8v-8.5Z"/>
+    </g>
+    <g id="Chr" fill="#0b9b91">
+      <path d="M175.3,63.7l-6.3,6.8c-6.6-9-20.8-5.3-20.8,7s14,16,20.9,7l6.6,6.6c-12.1,16.1-38.2,7-38.2-13.6s25.3-29.8,37.7-13.8h.1Z"/>
+      <path d="M176.8,98.1v-42.1h9.6v15.1c7-7.3,19.5-3.8,19.5,8.5v18.5h-9.8v-16c0-8.1-9.6-7.1-9.6.2v15.8h-9.7Z"/>
+      <path d="M208.9,98.1v-29.9h9.6v3.8c1.9-3.4,5-4.9,9.5-4.5v10.5c-5.8-1-9.3,1.7-9.3,7.8v12.3h-9.8Z"/>
+    </g>
   </g>
 </svg>

@@ -39,7 +39,7 @@ The GUI supports data preview, visual parameter configuration, plot-type switchi
 
 ### Download
 
-Get the source from [hewm2008/RectChr](https://github.com/hewm2008/RectChr), or download the [v1.50D archive](https://github.com/hewm2008/RectChr/archive/v1.50D.tar.gz).
+Get the source from [hewm2008/RectChr](https://github.com/hewm2008/RectChr), or download the [v1.50E archive](https://github.com/hewm2008/RectChr/archive/v1.50E.tar.gz).
 
 ```bash
 git clone https://github.com/hewm2008/RectChr.git
@@ -234,6 +234,12 @@ Explore individual plot types in [Basic_Tutorials](Basic_Tutorials), then combin
 ![Genetic statistics with links](Scene_Usage/example07_Genetics/OUT2.png)
 ![Regional zoom](Scene_Usage/example09_ZoomRegion/OUT1.png)
 ![Regional peaks and links](Scene_Usage/example10_Peaks/OUT1.png)
+
+#### Rice three-chromosome showcase
+
+[Data and configuration](Scene_Usage/example11_RiceThreeChr)
+
+![Rice three-chromosome multi-track showcase](Scene_Usage/example11_RiceThreeChr/OUT1.png)
 
 #### Marker labels
 

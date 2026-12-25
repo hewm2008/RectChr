@@ -51,7 +51,7 @@ The <b>new version</b> will be updated and maintained in <b>[hewm2008/RectChr](h
 </br><p align="center"><b>[hewm2008/RectChr](https://github.com/hewm2008/RectChr)</b></p>
 
 <b> 2.1 下载 Download</b>
-</br> Linux / macOS / Windows: [Download v1.50D](https://github.com/hewm2008/RectChr/archive/v1.50D.tar.gz)
+</br> Linux / macOS / Windows: [Download v1.50E](https://github.com/hewm2008/RectChr/archive/v1.50E.tar.gz)
 </br> Windows 用户可直接使用图形界面（GUI），需安装 [Perl](https://strawberryperl.com/)和[Python3](https://www.python.org/)。
 
   </br> <b>2.2 预依赖 Pre-install</b>
@@ -252,6 +252,9 @@ Two layers: the upper layer is a dot plot with increased layer height; the lower
 
 * Example 11) [LD Map](https://github.com/hewm2008/RectChr/blob/main/Basic_Tutorials/example09_LDMap_PairWiseLink)
 ![LDmap.png](https://github.com/hewm2008/RectChr/blob/main/Basic_Tutorials/example09_LDMap_PairWiseLink/OUT3.png)
+
+* Example 12) [Rice three-chromosome showcase](https://github.com/hewm2008/RectChr/blob/main/Scene_Usage/example11_RiceThreeChr)
+![out1.png](https://github.com/hewm2008/RectChr/blob/main/Scene_Usage/example11_RiceThreeChr/OUT1.png)
 
 ###  5 优势 Advantages
 

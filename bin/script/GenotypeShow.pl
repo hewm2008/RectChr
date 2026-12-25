@@ -185,9 +185,9 @@ elsif ($SNPNumber>1000)
 
 open (OB,">$OutPut.conf") || die "output file can't open $!" ;
 open (OC,">$OutPut.col") || die "output file can't open $!" ;
-print OC "Ref=\"#e41a1c\"\n";
-print OC "ALT=\"#4daf4a\"\n";
-print OC "Hete=\"#ffffb3\"\n";
+print OC "Ref=\"#A07F94\"\n";
+print OC "ALT=\"#8DB1A7\"\n";
+print OC "Hete=\"#CEA87D\"\n";
 print OC "MISS=\"#CCCCCC\"\n";
 close OC;
 
@@ -207,10 +207,6 @@ my $BBB=$ChrWidth*6;
 my $Recht=<<Rect;
 
 SetParaFor= global
-colormap_conf= Region.col
-
-
-SetParaFor = global
 File1 = $OutPut.genotype
 show_columns= File1:4
 chr_spacing_ratio=0      # Chr之间取消空隙
@@ -229,6 +225,9 @@ plot_type= heatmap
 track_height=$ChrWidth           #  样品过多，400个样品    2.5*400 即画布深度为1000  ，可以用body=1200 /样品数定义chr的宽度
 background_color="#FFFFFF"
 bg_stroke_width=0
+colormap_low_color="#CEA87D"             # 低值对应的颜色
+colormap_mid_color="#A18094"             # 中间值对应的颜色
+colormap_high_color="#A18094"            # 高值对应的颜色
 #stroke-width=$strokeWidth
 #colormap_legend_size=$SizeGradienRatio
 colormap_legend_shift_x=$AAA

@@ -372,7 +372,7 @@ def build_html(lang, gui_ver, engine_ver, params, blocks=None):
 
 
 
-def generate(dest_dir, langs=("zh", "en"), gui_ver="1.50D", engine_ver="1.50"):
+def generate(dest_dir, langs=("zh", "en"), gui_ver="1.50E", engine_ver="1.50"):
     """Render the manuals (PDF + Word); returns {lang: written Path}.
 
     Requires PySide6 (PDF) and optionally python-docx (Word)."""
@@ -420,7 +420,7 @@ def main():
     try:
         from gui import GUI_VERSION
     except ImportError:
-        GUI_VERSION = "1.50D"
+        GUI_VERSION = "1.50E"
     written = generate(dest, gui_ver=GUI_VERSION, engine_ver=engine_ver)
     for lang, p in written.items():
         print("%s: %s (%d bytes)" % (lang, p, p.stat().st_size))

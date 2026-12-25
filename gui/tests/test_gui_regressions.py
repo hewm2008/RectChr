@@ -59,6 +59,15 @@ def _run_all():
         img = icon.pixmap(size, size).toImage()
         check("logo: square icon renders at %dpx" % size,
               img.width() == size and _visible_px(img, img.pixelColor(0, 0)) > size * size // 4)
+    # the square icon is the centred emblem, not a crop of the wordmark
+    sq = icon.pixmap(64, 64).toImage()
+    opaque = [(x, y) for y in range(64) for x in range(64) if sq.pixelColor(x, y).alpha() > 30]
+    xs = [p[0] for p in opaque]
+    ys = [p[1] for p in opaque]
+    check("logo: square icon is the centred emblem (no wordmark crop)",
+          opaque and abs(min(xs) - (63 - max(xs))) <= 2
+          and abs(min(ys) - (63 - max(ys))) <= 2
+          and abs((max(xs) - min(xs)) - (max(ys) - min(ys))) <= 2)
     full = logo_pixmap()
     img = full.toImage()
     check("logo: about pixmap is 2x landscape on paper",
