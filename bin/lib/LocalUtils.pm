@@ -38,7 +38,7 @@ sub svg2PNGfunction
 	my $OutPutHere=shift;
 	my $Bin=$HashConfi_ref->{"global"}{Bin};
 	my $RealBin=$HashConfi_ref->{"global"}{RealBin};
-	if (!($OutPutHere=~s/.svg$/.svg/))
+	if (!($OutPutHere=~s/\.svg$/.svg/))
 	{
 		$OutPutHere=$OutPutHere.".svg";
 	}
